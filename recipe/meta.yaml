@@ -3,7 +3,7 @@
 
 package:
   name: r-svd
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: c8f99c62ada68fbb1b40ca5d20775d5177478598416a200f421003e6b21f6543
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
